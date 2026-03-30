@@ -1,0 +1,106 @@
+.hm-header {
+    box-shadow: none !important;
+    ion-toolbar {
+        --background: transparent;
+        // To-do change to part in ionic 8
+        backdrop-filter: blur(16px);
+        mask: linear-gradient(#f0f4ef, #f0f4ef, transparent);
+    }
+    ion-title {
+        padding-inline: 0px;
+    }
+    .switcher {
+        --padding-end: 6px;
+        --padding-start: 6px;
+    }
+}
+
+.date-nav {
+    display: flex;
+    overflow-x: auto;
+    padding: 8px 16px;
+    gap: 8px;
+    &> div {
+        text-wrap: nowrap;
+    }
+    .item {
+        background-color: #fff;
+        border-radius: 12px;
+        font-size: 1rem;
+        flex: 0 0 80px;
+        line-height: 1.4rem;
+        height: 70px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        &.active {
+            color: #fff;
+            background-color: #2D936C;
+            box-shadow: 0px 0px 8px #4b606f9e;
+        }
+        .date {
+            font-size: 1.5rem;
+            font-weight: 500;
+            display: block;
+            text-align: center;
+        }
+        .month {
+            font-size: 0.8rem;
+            max-width: 40px;
+            display: block;
+            word-break: break-all;
+            text-align: center;
+            line-height: 1.1rem;
+        }
+    }
+}
+
+ion-list {
+    gap: 8px;
+    display: flex !important;
+    flex-direction: column;
+}
+
+ion-item {
+    --background: #fff;
+    --border-radius: 12px;
+    --border-color: transparent;
+
+    &.done {
+        --background: #e8ebe7;
+        text-decoration: line-through;
+    }
+
+    .fields {
+        flex: 1;
+        padding-top: var(--ion-padding, 16px);
+        padding-bottom: var(--ion-padding, 16px);
+    }
+
+    .title {
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 0px;
+        font-variant-emoji: text;
+        color: var(--ion-color-base);
+    }
+
+    .title, .notes {
+        --padding-top: 0px !important;
+        --padding-bottom: 0px !important;
+        min-height: auto !important;
+    }
+
+    ion-icon {
+        min-width: 40px;
+    }
+}
+ion-item-option {
+    --background: none;
+    min-width: 70px;
+    height: 70%;
+    max-height: 50px;
+    border-radius: 15px;
+    margin: 0px 4px;
+    align-self: center;
+}
